@@ -1,0 +1,24 @@
+{
+  "name": "eski",
+  "symbol": "eskii",
+  "description": "closed.",
+  "image": "https://apricot-accurate-cheetah-695.mypinata.cloud/ipfs/bafkreifjbq5s7n47bdoshqsxqja4kfu5jwzdsmsf6q3ndmlfuhiwwqmdnq/bafkreifjbq5s7n47bdoshqsxqja4kfu5jwzdsmsf6q3ndmlfuhiwwqmdnq.jpeg",
+  "external_url": "https://t.me/ginzu_sol",
+  "seller_fee_basis_points": 0,
+  "attributes": [
+    { "trait_type": "Token Standard", "value": "Fungible" },
+    { "trait_type": "Chain", "value": "Solana" }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://apricot-accurate-cheetah-695.mypinata.cloud/ipfs/bafkreifjbq5s7n47bdoshqsxqja4kfu5jwzdsmsf6q3ndmlfuhiwwqmdnq/bafkreifjbq5s7n47bdoshqsxqja4kfu5jwzdsmsf6q3ndmlfuhiwwqmdnq.jpeg",
+        "type": "image/jpeg"
+      }
+    ],
+    "category": "image"
+  },
+  "extensions": {
+    "telegram": "https://t.me/ginzu_sol"
+  }
+}
